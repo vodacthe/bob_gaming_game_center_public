@@ -1,4 +1,4 @@
-- Tự động tiếp tục tải xuống và giải nén/cài đặt các game bị gián đoạn (tắt máy, khởi động lại, mất điện) ngay khi ứng dụng khởi động cùng Windows/SteamOS hoặc khi mở lại mà không cần bấm Tiếp tục thủ công.
-- Phân biệt rõ task bị gián đoạn hệ thống với task người dùng chủ động bấm Tạm dừng (task tự bấm Tạm dừng sẽ không tự chạy lại); bổ sung kiểm tra ổ đĩa đích và chờ kết nối mạng tối đa 60s sau khi khởi động OS, đồng thời giải nén/cài đặt lại trực tiếp từ file cục bộ cho các game bị ngắt giữa bước cài đặt.
-- Bắt sự kiện tắt máy/đăng xuất của hệ điều hành (`commitDataRequest`) để lưu trạng thái tạm dừng an toàn, tránh bị chặn bởi chế độ thu nhỏ xuống khay hệ thống.
-- Cập nhật tác vụ tự khởi động Windows Task Scheduler truyền đủ cờ `--autostart --minimized` đồng bộ với Linux/SteamOS và thêm tùy chọn bật/tắt tính năng tự động tiếp tục tải trong Cài đặt hệ thống (hỗ trợ đầy đủ Tiếng Việt / Tiếng Anh).
+- Mở thẳng Cửa hàng miễn phí (Kho Game) ngay khi khởi động ứng dụng thay vì màn hình Thư viện mặc định trước đây.
+- Cho phép bỏ qua bản cập nhật hiện tại của game đã cài đặt ngay trên thẻ game có nhãn "CÓ CẬP NHẬT" bằng menu chuột phải ("Bỏ qua cập nhật này"), tự động lưu cấu hình và vẫn thông báo bình thường khi cửa hàng có bản cập nhật mới hơn.
+- Hỗ trợ đầy đủ thao tác tay cầm (Controller/Gamepad) cho tính năng bỏ qua cập nhật: hiển thị gợi ý nút Y trên thanh điều khiển, bấm Y mở menu chọn sẵn "Bỏ qua cập nhật này" (A xác nhận, B đóng) và tự khôi phục vòng sáng tiêu điểm khi kệ cập nhật ẩn đi.
+- Đồng bộ bản dịch Tiếng Việt / Tiếng Anh cho toàn bộ menu ngữ cảnh và thông báo bỏ qua cập nhật.
