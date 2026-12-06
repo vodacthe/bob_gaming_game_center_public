@@ -1,4 +1,3 @@
-- Mở thẳng Cửa hàng miễn phí (Kho Game) ngay khi khởi động ứng dụng thay vì màn hình Thư viện mặc định trước đây.
-- Cho phép bỏ qua bản cập nhật hiện tại của game đã cài đặt ngay trên thẻ game có nhãn "CÓ CẬP NHẬT" bằng menu chuột phải ("Bỏ qua cập nhật này"), tự động lưu cấu hình và vẫn thông báo bình thường khi cửa hàng có bản cập nhật mới hơn.
-- Hỗ trợ đầy đủ thao tác tay cầm (Controller/Gamepad) cho tính năng bỏ qua cập nhật: hiển thị gợi ý nút Y trên thanh điều khiển, bấm Y mở menu chọn sẵn "Bỏ qua cập nhật này" (A xác nhận, B đóng) và tự khôi phục vòng sáng tiêu điểm khi kệ cập nhật ẩn đi.
-- Đồng bộ bản dịch Tiếng Việt / Tiếng Anh cho toàn bộ menu ngữ cảnh và thông báo bỏ qua cập nhật.
+- Nâng cấp Mở chặn mạng (Network Unblock) sử dụng công cụ mã nguồn mở Zapret v72.13 (winws.exe + WinDivert), mặc định bật sẵn để vượt chặn DPI nhà mạng trên toàn hệ thống (trình duyệt, Steam, Discord, game).
+- Hỗ trợ 3 chiến lược Zapret (Nhẹ Multisplit, Cân bằng Fake + Multidisorder + QUIC, Mạnh BadSeq + Discord UDP) và thêm nhóm tên miền Discord, Telegram.
+- Kiểm tra SHA-256 trước khi chạy, tự đóng tiến trình con khi thoát/lỗi và tự chuyển sang proxy dự phòng khi phát hiện anti-cheat hoặc thiếu quyền Admin.
