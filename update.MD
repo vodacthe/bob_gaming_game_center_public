@@ -1,4 +1,4 @@
-- Mở thẳng Cửa hàng miễn phí (Kho Game) ngay khi khởi động ứng dụng thay vì màn hình Thư viện mặc định trước đây.
-- Cho phép bỏ qua bản cập nhật hiện tại của game đã cài đặt ngay trên thẻ game có nhãn "CÓ CẬP NHẬT" bằng menu chuột phải ("Bỏ qua cập nhật này"), tự động lưu cấu hình và vẫn thông báo bình thường khi cửa hàng có bản cập nhật mới hơn.
-- Hỗ trợ đầy đủ thao tác tay cầm (Controller/Gamepad) cho tính năng bỏ qua cập nhật: hiển thị gợi ý nút Y trên thanh điều khiển, bấm Y mở menu chọn sẵn "Bỏ qua cập nhật này" (A xác nhận, B đóng) và tự khôi phục vòng sáng tiêu điểm khi kệ cập nhật ẩn đi.
-- Đồng bộ bản dịch Tiếng Việt / Tiếng Anh cho toàn bộ menu ngữ cảnh và thông báo bỏ qua cập nhật.
+- Nâng cấp Mở chặn mạng (Network Unblock) lên Zapret2 v1.0.8 đa nền tảng cho cả Windows và Linux / SteamOS, đồng thời làm gọn toàn bộ mô tả giao diện sang Zapret2.
+- Hỗ trợ vượt chặn DPI toàn hệ thống trên Linux / SteamOS qua nfqws2 kết hợp nftables / iptables NFQUEUE (cờ bypass an toàn, tự dọn rule firewall khi dừng hoặc khôi phục sau sự cố) và sửa /etc/hosts.
+- Giữ đủ 3 cấu hình Zapret2 Lua (Nhẹ Multisplit, Cân bằng Fake + Multidisorder + QUIC, Mạnh Fake Repeats + Discord UDP), xác thực SHA-256 trước khi chạy và tự tạm dừng khi phát hiện anti-cheat (kể cả qua Wine / Proton).
+- Khắc phục triệt để lỗi đơ giao diện (UI freeze) khi tự động đồng bộ save game qua Google Drive: chuyển toàn bộ quét cây thư mục sang luồng nền, truy vấn song song Drive API và tự dọn thư mục phiên bản rỗng cũ.
