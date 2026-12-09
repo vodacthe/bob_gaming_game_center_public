@@ -1,3 +1,4 @@
-- Nâng cấp Mở chặn mạng (Network Unblock) sử dụng công cụ mã nguồn mở Zapret v72.13 (winws.exe + WinDivert), mặc định bật sẵn để vượt chặn DPI nhà mạng trên toàn hệ thống (trình duyệt, Steam, Discord, game).
-- Hỗ trợ 3 chiến lược Zapret (Nhẹ Multisplit, Cân bằng Fake + Multidisorder + QUIC, Mạnh BadSeq + Discord UDP) và thêm nhóm tên miền Discord, Telegram.
-- Kiểm tra SHA-256 trước khi chạy, tự đóng tiến trình con khi thoát/lỗi và tự chuyển sang proxy dự phòng khi phát hiện anti-cheat hoặc thiếu quyền Admin.
+- Nâng cấp Mở chặn mạng (Network Unblock) lên Zapret2 v1.0.8 đa nền tảng cho cả Windows và Linux / SteamOS, đồng thời làm gọn toàn bộ mô tả giao diện sang Zapret2.
+- Hỗ trợ vượt chặn DPI toàn hệ thống trên Linux / SteamOS qua nfqws2 kết hợp nftables / iptables NFQUEUE (cờ bypass an toàn, tự dọn rule firewall khi dừng hoặc khôi phục sau sự cố) và sửa /etc/hosts.
+- Giữ đủ 3 cấu hình Zapret2 Lua (Nhẹ Multisplit, Cân bằng Fake + Multidisorder + QUIC, Mạnh Fake Repeats + Discord UDP), xác thực SHA-256 trước khi chạy và tự tạm dừng khi phát hiện anti-cheat (kể cả qua Wine / Proton).
+- Khắc phục triệt để lỗi đơ giao diện (UI freeze) khi tự động đồng bộ save game qua Google Drive: chuyển toàn bộ quét cây thư mục sang luồng nền, truy vấn song song Drive API và tự dọn thư mục phiên bản rỗng cũ.
