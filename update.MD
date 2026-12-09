@@ -1,4 +1,4 @@
-- Nâng cấp Mở chặn mạng (Network Unblock) lên Zapret2 v1.0.8 đa nền tảng cho cả Windows và Linux / SteamOS, đồng thời làm gọn toàn bộ mô tả giao diện sang Zapret2.
-- Hỗ trợ vượt chặn DPI toàn hệ thống trên Linux / SteamOS qua nfqws2 kết hợp nftables / iptables NFQUEUE (cờ bypass an toàn, tự dọn rule firewall khi dừng hoặc khôi phục sau sự cố) và sửa /etc/hosts.
-- Giữ đủ 3 cấu hình Zapret2 Lua (Nhẹ Multisplit, Cân bằng Fake + Multidisorder + QUIC, Mạnh Fake Repeats + Discord UDP), xác thực SHA-256 trước khi chạy và tự tạm dừng khi phát hiện anti-cheat (kể cả qua Wine / Proton).
-- Khắc phục triệt để lỗi đơ giao diện (UI freeze) khi tự động đồng bộ save game qua Google Drive: chuyển toàn bộ quét cây thư mục sang luồng nền, truy vấn song song Drive API và tự dọn thư mục phiên bản rỗng cũ.
+- Khắc phục triệt để lỗi treo ứng dụng (freeze) khi đang chơi game có lưu tự động liên tục: tắt hoàn toàn watcher thư mục save khi chạy game và chuyển quét tiến trình định kỳ sang luồng nền.
+- Chỉ kiểm tra và tự động đồng bộ save game dưới nền khi không có tiến trình game nào đang chạy (tự đồng bộ ngay sau khi đóng game, bỏ qua các tiện ích nền như Lossless Scaling / Wallpaper Engine và tự phục hồi trạng thái đồng bộ sau lỗi mạng tạm thời).
+- Khắc phục lỗi làm chậm mạng toàn hệ thống trên Windows: tự động nâng cấp cấu hình proxy PAC cũ sang Zapret2 khi khởi động cũng như ngay sau khi đóng anti-cheat.
+- Tăng cường độ phản hồi cho local PAC proxy dự phòng để yêu cầu tệp cấu hình PAC luôn trả về tức thời ngay cả khi hàng đợi kết nối đầy.
