@@ -1,4 +1,3 @@
-- Khắc phục triệt để lỗi treo ứng dụng (freeze) khi đang chơi game có lưu tự động liên tục: tắt hoàn toàn watcher thư mục save khi chạy game và chuyển quét tiến trình định kỳ sang luồng nền.
-- Chỉ kiểm tra và tự động đồng bộ save game dưới nền khi không có tiến trình game nào đang chạy (tự đồng bộ ngay sau khi đóng game, bỏ qua các tiện ích nền như Lossless Scaling / Wallpaper Engine và tự phục hồi trạng thái đồng bộ sau lỗi mạng tạm thời).
-- Khắc phục lỗi làm chậm mạng toàn hệ thống trên Windows: tự động nâng cấp cấu hình proxy PAC cũ sang Zapret2 khi khởi động cũng như ngay sau khi đóng anti-cheat.
-- Tăng cường độ phản hồi cho local PAC proxy dự phòng để yêu cầu tệp cấu hình PAC luôn trả về tức thời ngay cả khi hàng đợi kết nối đầy.
+- Khắc phục lỗi Zapret2 DPI engine không khởi động được do sai khác SHA-256 trên script Lua (lệch CRLF/LF khi đóng gói trên Windows) và bổ sung bước kiểm tra mã băm trước khi build.
+- Mở rộng nhóm Steam trong Network Unblock: bổ sung `steam-chat.com`, `images.steamusercontent.com`, `media.steampowered.com`, cụm CDN `*.fastly.steamstatic.com` và các hậu tố DPI (`steamusercontent.com`, `steamstatic.com`, `steamcontent.com`) để khắc phục lỗi `Failed to fetch` khi gửi ảnh trong Steam Chat.
+- Tự động khôi phục Zapret2 DPI engine khi khởi động ứng dụng sau các lần khởi chạy lỗi trước đó ngay cả khi cấu hình trước đó chỉ có mục hosts.
