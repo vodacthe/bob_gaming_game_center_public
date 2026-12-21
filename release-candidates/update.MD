@@ -1,3 +1,3 @@
-- Khắc phục lỗi Zapret2 DPI engine không khởi động được do sai khác SHA-256 trên script Lua (lệch CRLF/LF khi đóng gói trên Windows) và bổ sung bước kiểm tra mã băm trước khi build.
-- Mở rộng nhóm Steam trong Network Unblock: bổ sung `steam-chat.com`, `images.steamusercontent.com`, `media.steampowered.com`, cụm CDN `*.fastly.steamstatic.com` và các hậu tố DPI (`steamusercontent.com`, `steamstatic.com`, `steamcontent.com`) để khắc phục lỗi `Failed to fetch` khi gửi ảnh trong Steam Chat.
-- Tự động khôi phục Zapret2 DPI engine khi khởi động ứng dụng sau các lần khởi chạy lỗi trước đó ngay cả khi cấu hình trước đó chỉ có mục hosts.
+- Chia sẻ LAN (BobDrop): ưu tiên IP có độ trễ thấp nhất khi cùng tồn tại LAN và ZeroTier, chống nhảy IP liên tục và tự failover khi một đường mất kết nối.
+- Chia sẻ LAN (BobDrop): sửa nút Mở thư mục không hoạt động trên Linux / SteamOS (hỗ trợ xdg-open, gio, Dolphin và dọn biến môi trường PySide6).
+- Remote Gaming: tự động dò lại IP mới cho máy chủ đã ghép đôi khi đổi IP DHCP (qua ARP MAC, DNS/.local và quét nhanh mạng LAN /24), tránh báo OFFLINE sai.
