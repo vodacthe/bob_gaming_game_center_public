@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/BobGameCenter/vietnamese-catalog/main/schema.json",
-  "version": 10,
-  "updated_at": "2026-12-21T05:01:55Z",
+  "version": 11,
+  "updated_at": "2026-12-22T00:19:33Z",
   "catalog": {
     "rimworld": {
       "id": "rimworld",
@@ -947,17 +947,17 @@
           "id": "funguys_swarm_nghoainam281090_max",
           "team": "nghoainam281090-max",
           "team_url": "https://github.com/nghoainam281090-max/Funguys-Swarm-VH",
-          "version": "1.1.0",
+          "version": "1.1.1",
           "game_version_min": "1.0",
           "game_version_max": "",
           "notes": "Bản Việt hóa Funguys Swarm — Nguyễn Nam Indie",
-          "download_url": "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
+          "download_url": "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.1/Funguys_Swarm_VietHoa_v1.1.1_Manual.zip",
           "download": {
             "primary": {
               "type": "direct",
-              "url": "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
-              "sha256": "686bda86eea5f0b0771cdc353a185595c9c7a607f0d10c9ad4cc8a3059beb0e1",
-              "size_bytes": 1608268
+              "url": "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.1/Funguys_Swarm_VietHoa_v1.1.1_Manual.zip",
+              "sha256": "e5abca928f89e17ccca73325d4f8414ab635581d49744bfbb01c83f903053995",
+              "size_bytes": 1626812
             },
             "mirrors": []
           },
