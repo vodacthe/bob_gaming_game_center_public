@@ -1,2 +1,3 @@
-- Remote Gaming: thêm độ phân giải 1280x800 (Steam Deck 16:10)
-- Steam Deck Game Mode: sửa lỗi không nhận tay cầm cả ngoài UI lẫn trong phiên stream (ưu tiên libSDL2 hệ thống, bật background gamepad & HIDAPI SteamDeck, tự gỡ ignore-devices khi không thấy tay cầm và fallback focus Gamescope)
+- Remote Gaming: thêm nút điều khiển nổi (Floating Button) kiểu Artemis Android trong phiên stream (kéo thả, hỗ trợ chạm/chuột/tay cầm/bàn phím)
+- Quick Menu tích hợp Bàn phím ảo (OSK), Lệnh máy chủ Apollo (Server Commands qua ENet + Linux worker IPC), Phím đặc biệt (ESC/ALT+TAB/ALT+F4/WIN+D/CTRL+V...), bật/tắt chuột/thống kê/âm thanh/toàn màn hình
+- Phím tắt mở menu: Ctrl+Alt+Shift+O hoặc Select+LB+RB+Y; thêm tùy chọn bật/tắt trong Cài đặt Remote Gaming
