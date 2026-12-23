@@ -1,4 +1,3 @@
-- Đồng bộ đám mây: bổ sung tính năng Đồng bộ Mods (Sync Mods) tách biệt hoàn toàn với Save Game cho cả game Steam và non-Steam (chọn thư mục Mods, tải lên/tải về delta, đồng bộ ngay, xử lý xung đột trên Google Drive và Nextcloud).
-- Chia sẻ LAN (BobDrop): ưu tiên IP có độ trễ thấp nhất khi cùng tồn tại LAN và ZeroTier, chống nhảy IP liên tục và tự failover.
-- Chia sẻ LAN (BobDrop): sửa nút Mở thư mục trên Linux / SteamOS.
-- Remote Gaming: tự động dò lại IP mới cho máy chủ đã ghép đôi khi đổi IP DHCP.
+- Remote Gaming (Steam Deck / Linux): tích hợp libmoonlight-common-c.so x86_64 và sửa lỗi thiếu avutil-59.dll
+- Tự động nạp FFmpeg/libopus hệ thống trên Linux với VA-API và fallback decode phần mềm an toàn
+- Chạy SDL2 trên tiến trình worker main-thread riêng với SDL_VIDEODRIVER=x11 cho Game Mode (gamescope)
