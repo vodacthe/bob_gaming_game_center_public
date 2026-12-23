@@ -1,1 +1,2 @@
-- Sửa lỗi ModuleNotFoundError: No module named 'app' khi khởi chạy Linux stream worker trên Steam Deck (sửa repo_root và thêm PYTHONPATH)
+- Remote Gaming: thêm độ phân giải 1280x800 (Steam Deck 16:10)
+- Steam Deck Game Mode: sửa lỗi không nhận tay cầm cả ngoài UI lẫn trong phiên stream (ưu tiên libSDL2 hệ thống, bật background gamepad & HIDAPI SteamDeck, tự gỡ ignore-devices khi không thấy tay cầm và fallback focus Gamescope)
