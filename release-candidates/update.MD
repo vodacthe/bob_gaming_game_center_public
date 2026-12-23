@@ -1,3 +1,1 @@
-- Remote Gaming (Steam Deck / Linux): tích hợp libmoonlight-common-c.so x86_64 và sửa lỗi thiếu avutil-59.dll
-- Tự động nạp FFmpeg/libopus hệ thống trên Linux với VA-API và fallback decode phần mềm an toàn
-- Chạy SDL2 trên tiến trình worker main-thread riêng với SDL_VIDEODRIVER=x11 cho Game Mode (gamescope)
+- Sửa lỗi ModuleNotFoundError: No module named 'app' khi khởi chạy Linux stream worker trên Steam Deck (sửa repo_root và thêm PYTHONPATH)
