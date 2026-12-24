@@ -1,3 +1,1 @@
-- Remote Gaming: thêm nút điều khiển nổi (Floating Button) kiểu Artemis Android trong phiên stream (kéo thả, hỗ trợ chạm/chuột/tay cầm/bàn phím)
-- Quick Menu tích hợp Bàn phím ảo (OSK), Lệnh máy chủ Apollo (Server Commands qua ENet + Linux worker IPC), Phím đặc biệt (ESC/ALT+TAB/ALT+F4/WIN+D/CTRL+V...), bật/tắt chuột/thống kê/âm thanh/toàn màn hình
-- Phím tắt mở menu: Ctrl+Alt+Shift+O hoặc Select+LB+RB+Y; thêm tùy chọn bật/tắt trong Cài đặt Remote Gaming
+Fix Steam Deck Remote Gaming showing PS4 instead of Xbox controller (default Valve/unknown/virtual pads to Xbox 360 without DS4 touchpad/gyro caps + gamepad type option in settings) and fix Floating Menu button unresponsive to touch in SteamOS Game Mode (disable relative pointer lock in Game Mode, larger FAB hit-zone, touch-mouse fallback, swallow closing pointer-up, and fix open-menu key event handling)
