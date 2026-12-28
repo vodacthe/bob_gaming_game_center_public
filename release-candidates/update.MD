@@ -1,2 +1,4 @@
-- Sửa lỗi hiển thị dấu & (Profile & Phím tắt) trên tab Crosshair.
-- Bao gồm đầy đủ công cụ Crosshair Designer nhiều layer, Profile theo game (.exe) và Key Binding đa thiết bị (bàn phím / chuột / tay cầm, Hold & Toggle).
+- Chuyển nhãn NEW từ Kho Game Android sang công cụ Crosshair.
+- Dual-GPU FSR: làm nổi bật cảnh báo ĐỎ nguy cơ ban tài khoản trên game online có anti-cheat.
+- Dual-GPU FSR: gỡ bỏ DualGpuTestApp và chuyển 3 DLL runtime sang tải on-demand từ GitHub CDN (giảm dung lượng app ~21 MB, còn ~70 MB).
+- Bao gồm đầy đủ công cụ Crosshair Designer nhiều layer, Profile theo game (.exe) và Key Binding đa thiết bị.
