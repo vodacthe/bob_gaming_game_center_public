@@ -1,4 +1,2 @@
-- Bổ sung công cụ Crosshair trong menu Công Cụ Nâng Cao: bật/tắt tâm ngắm cố định (overlay click-through, tuỳ chọn ẩn khỏi OBS/Discord).
-- Crosshair Designer: thiết kế tâm ngắm nhiều layer (Lines/Bracket, Dot, Circle/4-Arc, Chevron, Pixel Drawing với bút vẽ/tẩy/nét thẳng/tô vùng/đối xứng 4 hướng, ảnh PNG), kéo thả vị trí, Undo/Redo và Nhập/Xuất JSON.
-- Profile theo từng game (.exe): tự động bật & chuyển crosshair, tinh chỉnh vị trí/tỷ lệ và ẩn khi Alt+Tab theo từng file .exe (chọn từ file hoặc thư viện game).
-- Key Binding đa thiết bị: gán nút bàn phím, chuột (LMB/RMB/MMB/Mouse4/Mouse5) hoặc tay cầm (kể cả combo) ở chế độ Hold (giữ để hiện, thả để tắt), Toggle (bấm bật/tắt) hoặc Hold-Hide.
+- Sửa lỗi hiển thị dấu & (Profile & Phím tắt) trên tab Crosshair.
+- Bao gồm đầy đủ công cụ Crosshair Designer nhiều layer, Profile theo game (.exe) và Key Binding đa thiết bị (bàn phím / chuột / tay cầm, Hold & Toggle).
