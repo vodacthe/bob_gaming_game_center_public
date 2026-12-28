@@ -1,3 +1,6 @@
-- Khắc phục lỗi Zapret2 DPI engine không khởi động được do sai khác SHA-256 trên script Lua (lệch CRLF/LF khi đóng gói trên Windows) và bổ sung bước kiểm tra mã băm trước khi build.
-- Mở rộng nhóm Steam trong Network Unblock: bổ sung `steam-chat.com`, `images.steamusercontent.com`, `media.steampowered.com`, cụm CDN `*.fastly.steamstatic.com` và các hậu tố DPI (`steamusercontent.com`, `steamstatic.com`, `steamcontent.com`) để khắc phục lỗi `Failed to fetch` khi gửi ảnh trong Steam Chat.
-- Tự động khôi phục Zapret2 DPI engine khi khởi động ứng dụng sau các lần khởi chạy lỗi trước đó ngay cả khi cấu hình trước đó chỉ có mục hosts.
+- **Remote Gaming trên Steam Deck / SteamOS**: đóng gói thư viện `libmoonlight-common-c.so` (x86_64), tách worker SDL2 chạy trên main thread tương thích Gamescope, sửa nhận tay cầm trong Game Mode, bổ sung độ phân giải `1280x800 (Steam Deck 16:10)` và tự động cập nhật IP máy chủ khi đổi DHCP.
+- **Floating Menu song ngữ & Stream Stats Overlay**: bổ sung nút nổi kiểu Artemis cảm ứng mượt trong Game Mode với menu song ngữ Tiếng Việt có dấu · Tiếng Anh (bàn phím ảo OSK, lệnh máy chủ Apollo, phím tắt đặc biệt), nạp `SDL2_ttf` fallback qua `pysdl2-dll` trên SteamOS và hiển thị tức thì bảng Stream Stats có nền tối.
+- **Tay cầm Remote Gaming (Xbox 360 / DS4)**: mặc định giả lập Xbox 360 (XInput) cho Steam Deck và tay cầm ảo thay vì DualShock 4, bổ sung mục chọn loại tay cầm giả lập (`Tự động / Xbox 360 / PlayStation DS4`) trong cài đặt.
+- **Đồng bộ Mods lên đám mây (Cloud Sync Mods)**: hỗ trợ chọn thư mục Mods, tải lên/tải về và đồng bộ tự động qua Google Drive và Nextcloud tương tự Cloud Save.
+- **Chia sẻ LAN (BobDrop)**: ưu tiên địa chỉ IP có độ trễ thấp nhất khi vừa có mạng LAN vừa có ZeroTier/VPN (khắc phục lỗi nhảy/mất thiết bị) và sửa nút Mở thư mục trên Linux/SteamOS.
+- **DualGPUScale**: tích hợp tăng khung hình AMD Dual-GPU FSR Frame Generation.
