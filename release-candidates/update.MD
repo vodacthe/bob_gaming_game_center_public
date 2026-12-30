@@ -1,4 +1,5 @@
-- Chuyển nhãn NEW từ Kho Game Android sang công cụ Crosshair.
-- Dual-GPU FSR: làm nổi bật cảnh báo ĐỎ nguy cơ ban tài khoản trên game online có anti-cheat.
-- Dual-GPU FSR: gỡ bỏ DualGpuTestApp và chuyển 3 DLL runtime sang tải on-demand từ GitHub CDN (giảm dung lượng app ~21 MB, còn ~70 MB).
-- Bao gồm đầy đủ công cụ Crosshair Designer nhiều layer, Profile theo game (.exe) và Key Binding đa thiết bị.
+- Bổ sung công cụ Crosshair trong menu Công Cụ Nâng Cao (gắn nhãn NEW): bật/tắt tâm ngắm cố định trên màn hình (overlay click-through, tuỳ chọn ẩn khỏi OBS/Discord).
+- Crosshair Designer: thiết kế tâm ngắm nhiều layer (Lines/Bracket, Dot, Circle/4-Arc, Chevron, Pixel Drawing với bút vẽ/tẩy/nét thẳng/tô vùng/đối xứng 4 hướng, ảnh PNG), kéo thả vị trí, Undo/Redo và Nhập/Xuất JSON.
+- Profile theo từng game (.exe): tự động bật & chuyển crosshair, tinh chỉnh vị trí/tỷ lệ và tự ẩn khi Alt+Tab theo từng file .exe (chọn từ file hoặc thư viện game).
+- Key Binding đa thiết bị: gán nút bàn phím, chuột (LMB/RMB/MMB/Mouse4/Mouse5) hoặc tay cầm (kể cả combo) ở chế độ Hold (giữ để hiện, thả để tắt), Toggle (bấm bật/tắt) hoặc Hold-Hide.
+- Dual-GPU FSR: làm nổi bật cảnh báo ĐỎ nguy cơ ban tài khoản trên game online có anti-cheat, gỡ bỏ DualGpuTestApp và chuyển 3 DLL runtime sang tải on-demand từ GitHub CDN (giảm dung lượng app ~21 MB, còn ~70 MB).
