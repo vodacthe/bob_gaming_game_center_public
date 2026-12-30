@@ -1,6 +1,5 @@
-- **Remote Gaming trên Steam Deck / SteamOS**: đóng gói thư viện `libmoonlight-common-c.so` (x86_64), tách worker SDL2 chạy trên main thread tương thích Gamescope, sửa nhận tay cầm trong Game Mode, bổ sung độ phân giải `1280x800 (Steam Deck 16:10)` và tự động cập nhật IP máy chủ khi đổi DHCP.
-- **Floating Menu song ngữ & Stream Stats Overlay**: bổ sung nút nổi kiểu Artemis cảm ứng mượt trong Game Mode với menu song ngữ Tiếng Việt có dấu · Tiếng Anh (bàn phím ảo OSK, lệnh máy chủ Apollo, phím tắt đặc biệt), nạp `SDL2_ttf` fallback qua `pysdl2-dll` trên SteamOS và hiển thị tức thì bảng Stream Stats có nền tối.
-- **Tay cầm Remote Gaming (Xbox 360 / DS4)**: mặc định giả lập Xbox 360 (XInput) cho Steam Deck và tay cầm ảo thay vì DualShock 4, bổ sung mục chọn loại tay cầm giả lập (`Tự động / Xbox 360 / PlayStation DS4`) trong cài đặt.
-- **Đồng bộ Mods lên đám mây (Cloud Sync Mods)**: hỗ trợ chọn thư mục Mods, tải lên/tải về và đồng bộ tự động qua Google Drive và Nextcloud tương tự Cloud Save.
-- **Chia sẻ LAN (BobDrop)**: ưu tiên địa chỉ IP có độ trễ thấp nhất khi vừa có mạng LAN vừa có ZeroTier/VPN (khắc phục lỗi nhảy/mất thiết bị) và sửa nút Mở thư mục trên Linux/SteamOS.
-- **DualGPUScale**: tích hợp tăng khung hình AMD Dual-GPU FSR Frame Generation.
+- Bổ sung công cụ Crosshair trong menu Công Cụ Nâng Cao (gắn nhãn NEW): bật/tắt tâm ngắm cố định trên màn hình (overlay click-through, tuỳ chọn ẩn khỏi OBS/Discord).
+- Crosshair Designer: thiết kế tâm ngắm nhiều layer (Lines/Bracket, Dot, Circle/4-Arc, Chevron, Pixel Drawing với bút vẽ/tẩy/nét thẳng/tô vùng/đối xứng 4 hướng, ảnh PNG), kéo thả vị trí, Undo/Redo và Nhập/Xuất JSON.
+- Profile theo từng game (.exe): tự động bật & chuyển crosshair, tinh chỉnh vị trí/tỷ lệ và tự ẩn khi Alt+Tab theo từng file .exe (chọn từ file hoặc thư viện game).
+- Key Binding đa thiết bị: gán nút bàn phím, chuột (LMB/RMB/MMB/Mouse4/Mouse5) hoặc tay cầm (kể cả combo) ở chế độ Hold (giữ để hiện, thả để tắt), Toggle (bấm bật/tắt) hoặc Hold-Hide.
+- Dual-GPU FSR: làm nổi bật cảnh báo ĐỎ nguy cơ ban tài khoản trên game online có anti-cheat, gỡ bỏ DualGpuTestApp và chuyển 3 DLL runtime sang tải on-demand từ GitHub CDN (giảm dung lượng app ~21 MB, còn ~70 MB).
