@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/BobGameCenter/vietnamese-catalog/main/schema.json",
-  "version": 23,
-  "updated_at": "2026-12-31T05:53:57Z",
+  "version": 24,
+  "updated_at": "2026-12-31T14:13:54Z",
   "catalog": {
     "rimworld": {
       "id": "rimworld",
@@ -831,17 +831,17 @@
           "id": "the_sims_4_huuhungn",
           "team": "huuhungn",
           "team_url": "https://github.com/huuhungn/sims4-viet-hoa",
-          "version": "2026.12.31",
+          "version": "2026.12.31.2",
           "game_version_min": "1.0",
           "game_version_max": "",
           "notes": "Fan-made Vietnamese translation of The Sims 4: text package plus tools that build the font and weekday names on the player's PC.",
-          "download_url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2026.12.31/SimsVietHoa-20261231.zip",
+          "download_url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2026.12.31.2/SimsVietHoa-20261231-2.zip",
           "download": {
             "primary": {
               "type": "direct",
-              "url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2026.12.31/SimsVietHoa-20261231.zip",
-              "sha256": "1a01aa2a9e42e69a06179077c906968d0bf37cf7745ea9750eada172db5a4d98",
-              "size_bytes": 7301863
+              "url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2026.12.31.2/SimsVietHoa-20261231-2.zip",
+              "sha256": "380ccad11f8902ae15ca44f73bf77d232dbee90d33c95e64700893604335c82e",
+              "size_bytes": 7302288
             },
             "mirrors": []
           },
@@ -985,17 +985,17 @@
           "id": "scavland_diiexe",
           "team": "diiexe",
           "team_url": "https://github.com/diiexe/Scavland-VietHoa",
-          "version": "3.0.0",
+          "version": "0.9.23-r1",
           "game_version_min": "1.0",
           "game_version_max": "",
           "notes": "Bản Việt hóa Scavland (Tiếng Việt / Vietsub / Vietnamese Mod) hỗ trợ Steam v0.9.23 — Miễn phí 100%, không sửa file gốc game.",
-          "download_url": "https://github.com/diiexe/Scavland-VietHoa/releases/download/v3.0.0/Scavland_VietHoa_v3.0.0.zip",
+          "download_url": "https://github.com/diiexe/Scavland-VietHoa/releases/download/v0.9.23-r1/Scavland-Viet-Hoa-v0.9.23-r1.zip",
           "download": {
             "primary": {
               "type": "direct",
-              "url": "https://github.com/diiexe/Scavland-VietHoa/releases/download/v3.0.0/Scavland_VietHoa_v3.0.0.zip",
-              "sha256": "306f0d235cf98b212571237398fd7cb5acc0777496466afd4a6c4b26e24d3b7a",
-              "size_bytes": 4847311
+              "url": "https://github.com/diiexe/Scavland-VietHoa/releases/download/v0.9.23-r1/Scavland-Viet-Hoa-v0.9.23-r1.zip",
+              "sha256": "8b70a68609034e783f305329a82edb034a3730c22ad06ad760389745a6350a15",
+              "size_bytes": 4847325
             },
             "mirrors": []
           },
