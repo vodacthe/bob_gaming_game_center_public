@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/BobGameCenter/vietnamese-catalog/main/schema.json",
-  "version": 26,
-  "updated_at": "2027-01-01T19:41:43Z",
+  "version": 27,
+  "updated_at": "2027-01-02T13:25:09Z",
   "catalog": {
     "rimworld": {
       "id": "rimworld",
@@ -831,17 +831,17 @@
           "id": "the_sims_4_huuhungn",
           "team": "huuhungn",
           "team_url": "https://github.com/huuhungn/sims4-viet-hoa",
-          "version": "2027.01.01.4",
+          "version": "2027.01.02.2",
           "game_version_min": "1.0",
           "game_version_max": "",
           "notes": "Fan-made Vietnamese translation of The Sims 4: text package plus tools that build the font and weekday names on the player's PC.",
-          "download_url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2027.01.01.4/SimsVietHoa-20270101-4.zip",
+          "download_url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2027.01.02.2/SimsVietHoa-20270102-2.zip",
           "download": {
             "primary": {
               "type": "direct",
-              "url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2027.01.01.4/SimsVietHoa-20270101-4.zip",
-              "sha256": "20fd00e91a9e7f897a008c517dd5fd003f177ec858ff6e56e033d9599f2b103b",
-              "size_bytes": 7305225
+              "url": "https://github.com/huuhungn/sims4-viet-hoa/releases/download/v2027.01.02.2/SimsVietHoa-20270102-2.zip",
+              "sha256": "1c2cd38b2dae4263f73ad0fe79796fbb255b5034f94a7f253056df5aedf8a2df",
+              "size_bytes": 7305782
             },
             "mirrors": []
           },
